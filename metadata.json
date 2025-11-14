@@ -1,0 +1,5 @@
+{
+  "name": "Your Age",
+  "description": "An elegant and fully functional offline age calculator. Discover your precise age in years, months, and days, along with interesting statistics like your total time alive and a countdown to your next birthday.",
+  "requestFramePermissions": []
+}

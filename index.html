@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Age Calculator</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      body {
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+        background-color: #f8fafc; /* Light gray background */
+      }
+
+      @keyframes fade-in-up {
+        from {
+          opacity: 0;
+          transform: translateY(20px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      .animate-fade-in-up {
+        animation: fade-in-up 0.5s ease-out forwards;
+      }
+      
+      /* Dark mode styles */
+      body.dark {
+          background-color: #111827; /* gray-900 */
+          color: #d1d5db; /* gray-300 */
+      }
+      body.dark .bg-gray-50 { background-color: #111827; }
+      body.dark .bg-white { background-color: #1f2937; } /* gray-800 */
+      body.dark .bg-gray-100 { background-color: #374151; } /* gray-700 */
+      body.dark .bg-gray-100\/70 { background-color: rgba(55, 65, 81, 0.7); }
+      body.dark .backdrop-blur-sm { backdrop-filter: blur(4px); }
+      body.dark .bg-gray-50\/80 { background-color: rgba(17, 24, 39, 0.8); }
+
+      body.dark .text-gray-800 { color: #f9fafb; } /* gray-50 */
+      body.dark .text-gray-700 { color: #d1d5db; } /* gray-300 */
+      body.dark .text-gray-600 { color: #9ca3af; } /* gray-400 */
+      body.dark .text-gray-500 { color: #6b7280; } /* gray-500 */
+      body.dark .text-gray-400 { color: #9ca3af; } /* gray-400 */
+      body.dark .placeholder-gray-400::placeholder { color: #9ca3af; }
+
+      body.dark .border-b { border-color: #374151; }
+      body.dark .border-gray-200 { border-color: #374151; }
+      body.dark .border-gray-300 { border-color: #4b5563; }
+
+      body.dark .hover\:bg-gray-100:hover { background-color: #374151; }
+      body.dark .hover\:bg-red-100:hover { background-color: rgba(239, 68, 68, 0.2); }
+      body.dark .rounded-full.hover\:bg-gray-100:hover { background-color: #4b5563; }
+
+      body.dark .shadow-lg { box-shadow: 0 10px 15px -3px rgba(0,0,0,0.3), 0 4px 6px -2px rgba(0,0,0,0.25); }
+      body.dark .shadow-md { box-shadow: 0 4px 6px -1px rgba(0,0,0,0.3), 0 2px 4px -1px rgba(0,0,0,0.26); }
+      body.dark .shadow-xl { box-shadow: 0 20px 25px -5px rgba(0,0,0,0.3), 0 10px 10px -5px rgba(0,0,0,0.24); }
+
+      body.dark .bg-green-100 { background-color: #064e3b; }
+      body.dark .text-green-700 { color: #a7f3d0; }
+      body.dark .border-green-300 { border-color: #34d399; }
+
+      body.dark .bg-orange-50 { background-color: #374151; }
+      body.dark .border-orange-200 { border-color: #6b7280; }
+      body.dark .text-orange-800 { color: #fb923c; }
+
+      body.dark .bg-orange-100 { background-color: #7c2d12; }
+      body.dark .text-orange-800 { color: #fdba74; }
+
+      body.dark .focus\:ring-orange-500:focus { --tw-ring-color: #f97316; }
+
+      body.dark input[type="date"]::-webkit-calendar-picker-indicator,
+      body.dark input[type="time"]::-webkit-calendar-picker-indicator {
+          filter: invert(1);
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.29.0"
+  }
+}
+</script>
+</head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
